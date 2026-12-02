@@ -152,3 +152,6 @@ wheel
 xxhash
 yarl
 zstandard
+
+# New dependencies
+pydantic-core
