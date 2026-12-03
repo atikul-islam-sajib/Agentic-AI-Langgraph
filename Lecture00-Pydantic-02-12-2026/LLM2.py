@@ -115,3 +115,5 @@ Overall, I would rate the application 3 out of 5.
 response = model.invoke(prompt.invoke({"feedback": feedback}))
 
 print(response)
+
+print(response.model_dump_json(indent=4))
